@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>212</title>
+    <meta name="google" content="notranslate" />
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div class="supah" id="supah"></div>
+
+    <script>
+      const supah = document.getElementById('supah');
+
+      for (let x = 0; x < 100; x++) {
+        const wave = document.createElement('div');
+        wave.className = 'wave';
+
+        const side = document.createElement('div');
+        side.className = 'side';
+
+        wave.appendChild(side);
+        supah.appendChild(wave);
+      }
+    </script>
+  </body>
+</html>
